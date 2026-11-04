@@ -1,5 +1,6 @@
 # 🔥 News
 
+- *2026.11*: &nbsp;🎉 [SPARTA](https://arxiv.org/abs/2610.34824) was accepted by HPCA 2027!
 - *2026.07*: &nbsp;🎉 [FSL-HDnn AI Chip](https://ieeexplore.ieee.org/document/11610865/) was accepted by JSSC!
 - *2026.03*: &nbsp;🎉 [Proxima](https://ieeexplore.ieee.org/abstract/document/11433588) was accepted by TC after a long journey!
 - *2026.01*: &nbsp;🎉 I have joint Zhejiang University as an assistant professor!

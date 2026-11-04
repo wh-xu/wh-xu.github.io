@@ -7,7 +7,7 @@
 <div class='paper-box-text' markdown="1">
 
   [FSL-HDnn: A 40-nm Few-Shot On-Device Learning Accelerator With Integrated Feature Extraction and Hyperdimensional Computing](https://ieeexplore.ieee.org/document/11610865/) \\
-  <ins>**Weihong Xu**</ins>, Chang Eun Song, Haichao Yang, Leo Liu, Meng-Fan Chang, Carlos H. Diaz, Tajana Rosing, and Mingu Kang \\
+  <ins>**Weihong Xu**</ins>*, Chang Eun Song*, Haichao Yang, Leo Liu, Meng-Fan Chang, Carlos H. Diaz, Tajana Rosing, and Mingu Kang \\
   *IEEE Journal of Solid-State Circuits (JSSC), 2026* * Equal contribution
 
 </div>

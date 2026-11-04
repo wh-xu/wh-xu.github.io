@@ -1,6 +1,6 @@
 # 📝 Full Publication List
 
-## Published Journals
+## Journals
 
 - **[JSSC 2026]** [FSL-HDnn: A 40-nm Few-Shot On-Device Learning Accelerator With Integrated Feature Extraction and Hyperdimensional Computing](https://ieeexplore.ieee.org/document/11610865) \
   <ins>**Weihong Xu**</ins>, Chang Eun Song, Haichao Yang, Leo Liu, Meng-Fan Chang, Carlos H. Diaz, Tajana Rosing, and Mingu Kang \
@@ -42,8 +42,11 @@
   *IEEE Journal on Emerging and Selected Topics in Circuits and Systems (JETCAS), 2020*
 
 
-## Published Conferences
+## Conferences
 
+- **[HPCA 2027]** [SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference](https://arxiv.org/abs/2610.34824) \
+  Yanzhen Zhou, Zhengyu Han, Qunyou Liu, Zheyu Yan, <ins>**Weihong Xu**</ins>, and Cheng Zhuo \
+  *IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027*
 - **[VLSI 2025]** [Clo-HDnn: A 4.66 TLOPS/W and 3.78 TOPS/W Continual On-Device Learning Accelerator with Energy-Efficient Hyperdimensional Computing via Progressive Search](https://ieeexplore.ieee.org/abstract/document/11074827) \
   Chang Eun Song*, <ins>**Weihong Xu**</ins>*, Keming Fan, Soumil Jain, Gopabandhu Hota, Haichao Yang, Leo Liu, Kerem Akarvardar, Meng-Fan Chang, Carlos H. Diaz, Gert Cauwenberghs, Tajana Rosing, and Mingu Kang \
   *Symposium on VLSI Technology and Circuits (VLSI Technology and Circuits), 2025* * Equal contribution

@@ -44,6 +44,9 @@
 
 ## Conferences
 
+- **[DATE 2027]** [VEGA: A Scalable Software-Hardware Co-design for Genome Alignment using RVV Extension](https://arxiv.org/abs/2611.28741) \
+  <ins>**Weihong Xu**</ins>, Shijie Xu, Qunyou Liu, Giovanni Ansaloni, Cheng Zhuo, and David Atienza \
+  *Design, Automation and Test in Europe Conference (DATE), 2027*
 - **[HPCA 2027]** [SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference](https://arxiv.org/abs/2610.34824) \
   Yanzhen Zhou, Zhengyu Han, Qunyou Liu, Zheyu Yan, <ins>**Weihong Xu**</ins>, and Cheng Zhuo \
   *IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027*
